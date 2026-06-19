@@ -1,4 +1,4 @@
-# Intelligent Document Assistant
+# RAG based PDF Assistant
 
 An AI-powered document assistant that enables researchers and students to interact with PDF documents using Retrieval-Augmented Generation (RAG). The application processes academic papers, creates searchable embeddings, retrieves relevant information, and generates context-aware answers using Mistral-7B.
 
