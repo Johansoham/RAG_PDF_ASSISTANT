@@ -18,7 +18,7 @@ An AI-powered document assistant that enables researchers and students to intera
 
 ---
 
-## Project Structure
+## Project Structur
 
 ```text
 document-assistant/
